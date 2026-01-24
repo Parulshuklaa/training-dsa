@@ -66,6 +66,7 @@ def in_range(num, start, end):
 print(in_range(5, 1, 10))
 
 
+
 #Q10. Even or odd
 def even_or_odd(num):
     return "Even" if num % 2 == 0 else "Odd"
