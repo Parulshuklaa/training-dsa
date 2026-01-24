@@ -1,0 +1,75 @@
+#Q1. Print “Parul”
+def print_name():
+    print("Parul")
+
+print_name()
+
+#Q2. unction with two arguments
+def print_two(a, b):
+    print(a, b)
+
+print_two(10, 20)
+
+
+#Q3. Function with unknown number of arguments
+def print_args(*args):
+    for arg in args:
+        print(arg)
+
+print_args(1, 2, 3, 4)
+
+
+#Q4. Function with keyword arguments
+def print_kwargs(**kwargs):
+    for key, value in kwargs.items():
+        print(key, value)
+
+print_kwargs(name="Parul", age=21)
+
+
+#Q5. Function that takes a list
+def print_list(lst):
+    for item in lst:
+        print(item)
+
+print_list([1, 2, 3])
+
+
+#Q6. Maximum of four numbers
+def max_of_four(a, b, c, d):
+    return max(a, b, c, d)
+
+print(max_of_four(4, 9, 2, 7))
+
+
+#Q7. Sum of numbers in a list
+def sum_list(lst):
+    return sum(lst)
+
+print(sum_list([1, 2, 3, 4]))
+
+
+#Q8. Multiply numbers in a list
+def multiply_list(lst):
+    result = 1
+    for num in lst:
+        result *= num
+    return result
+
+print(multiply_list([1, 2, 3, 4]))
+
+
+#Q9. Check if number is in a given range
+def in_range(num, start, end):
+    return start <= num <= end
+
+print(in_range(5, 1, 10))
+
+
+#Q10. Even or odd
+def even_or_odd(num):
+    return "Even" if num % 2 == 0 else "Odd"
+
+print(even_or_odd(7))
+
+
